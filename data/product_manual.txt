@@ -1,0 +1,20 @@
+Product: Wireless Bluetooth Earbuds - Model X200
+
+Setup Instructions:
+Charge the earbuds fully before first use (approx. 1.5 hours).
+Open the charging case; earbuds will automatically pair with each other.
+Go to your phone's Bluetooth settings and select "X200 Earbuds" to connect.
+Once connected, a voice prompt will confirm "Connected."
+
+Basic Controls:
+Single tap: Play/Pause
+Double tap: Next track
+Triple tap: Previous track
+Long press: Activate voice assistant
+
+Troubleshooting:
+If earbuds won't pair: Reset by holding both earbuds' buttons for 10 seconds until LED blinks white.
+If sound is one-sided: Ensure both earbuds are charged and reconnect via Bluetooth.
+
+Battery life: Approx. 6 hours per charge, 24 hours with charging case.
+Warranty: 12 months from date of purchase, covers manufacturing defects only.

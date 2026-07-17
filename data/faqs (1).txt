@@ -1,0 +1,23 @@
+Q: How long does delivery take?
+A: Standard delivery takes 3-5 business days. Express delivery takes 1-2 business days.
+
+Q: How can I track my order?
+A: You can track your order using the tracking link sent to your email, or by logging into your account and checking "My Orders."
+
+Q: What payment methods do you accept?
+A: We accept credit/debit cards, bank transfer, and cash on delivery (COD).
+
+Q: Can I cancel my order after placing it?
+A: Yes, orders can be cancelled within 24 hours of placing them, as long as they haven't been shipped yet.
+
+Q: Do you offer international shipping?
+A: Currently, we only ship within Pakistan. International shipping is not available yet.
+
+Q: How do I return a damaged product?
+A: Contact support within 7 days of delivery with photos of the damaged item, and we will arrange a replacement or refund.
+
+Q: Is my payment information secure?
+A: Yes, all payments are processed through secure, encrypted payment gateways.
+
+Q: How do I change my delivery address after ordering?
+A: You can change the address within 12 hours of ordering by contacting support, before the order is shipped.

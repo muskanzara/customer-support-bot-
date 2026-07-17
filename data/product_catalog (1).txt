@@ -1,0 +1,8 @@
+Product Catalog
+
+Product ID: P001 | Name: Wireless Bluetooth Earbuds X200 | Category: Electronics | Price: PKR 3,499 | Stock: In Stock
+Product ID: P002 | Name: Smart Fitness Band | Category: Electronics | Price: PKR 2,999 | Stock: In Stock
+Product ID: P003 | Name: Cotton Casual Shirt (Men) | Category: Clothing | Price: PKR 1,499 | Stock: Out of Stock
+Product ID: P004 | Name: Leather Wallet | Category: Accessories | Price: PKR 1,999 | Stock: In Stock
+Product ID: P005 | Name: Stainless Steel Water Bottle | Category: Home & Living | Price: PKR 899 | Stock: In Stock
+Product ID: P006 | Name: Wireless Mouse | Category: Electronics | Price: PKR 1,299 | Stock: Low Stock (3 left)

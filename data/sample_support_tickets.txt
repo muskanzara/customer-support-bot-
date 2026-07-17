@@ -1,0 +1,19 @@
+Sample Past Support Conversations
+
+Ticket #1:
+Customer: My order is showing delivered but I didn't get anything, what's going on?
+Agent: I'm sorry to hear that. Can you please share your order ID so I can check with our delivery partner?
+Customer: ORD-10293
+Agent: Thank you, checking now. I can see the delivery partner marked it delivered by mistake. We're arranging a re-delivery within 2 business days.
+
+Ticket #2:
+Customer: Can I return this shirt I bought, it's too small?
+Agent: Sure! Since it's a sizing issue, you're eligible for a free exchange within 7 days. Would you like a different size or a refund?
+Customer: Different size please, medium instead of small.
+Agent: Got it, I've arranged a pickup for the small size and will ship the medium size once we receive it.
+
+Ticket #3:
+Customer: Why is COD not available for my area?
+Agent: COD availability depends on your delivery zone. Could you share your city/area so I can confirm?
+Customer: Multan
+Agent: COD is currently unavailable in Multan due to logistics restrictions, but online payment methods are supported there.

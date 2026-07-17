@@ -1,14 +1,14 @@
 import os
 
-def load_docouments(data_folder= "data"):
-    docouments = []
+def load_documents(data_folder= "data"):
+    documents = []
     for filename in os.listdir(data_folder):
         if filename.endswith(".txt"):
             filepath = os.path.join(data_folder, filename)
             with open(filepath, 'r', encoding='utf-8') as f:
                 text = f.read() 
-                docouments.append({"filename": filename, "text": text})
-    return docouments
+                documents.append({"filename": filename, "text": text})
+    return documents
 
 def chunk_text(text, chunk_size=300):
     words = text.split()
@@ -20,7 +20,7 @@ def chunk_text(text, chunk_size=300):
 
 #Test the functions
 if __name__ == "__main__":
-    documents = load_docouments()
+    documents = load_documents()
     print(f"Total file loaded : {len(documents)}")
     for doc in documents:
         chunks = chunk_text(doc["text"])
